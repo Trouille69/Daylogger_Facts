@@ -54,7 +54,8 @@
         "Honey can remain edible for thousands of years.",
         "A day on Venus is longer than its year.",
         "Sharks existed before trees.",
-        "There are more possible chess games than atoms in the observable universe."
+        "There are more possible chess games than atoms in the observable universe.",
+        "A standard 52-card deck has about 8 × 10⁶⁷ possible arrangements. Most shuffles have never occurred in human history."
     ],
     "COOL BUG FACT": [
         "One day you will have to pay for your actions.",
@@ -65,7 +66,8 @@
         "The bug only reproduces when nobody is watching.",
         "The root cause is always in the last place you look.",
         "This notification may contain a race condition.",
-        "The issue is always obvious after you find it."
+        "The issue is always obvious after you find it.",
+        "In 2038, some 32-bit computers will time travel back to 1901 because their timestamp counter overflows"
     ],
     "SUSPENSION": [
         "Ride comfort is mostly about managing energy.",
