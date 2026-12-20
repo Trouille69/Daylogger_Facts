@@ -1,0 +1,19 @@
+{
+  "outfits": [
+    {
+      "outfit_name": "christmas_hat",
+      "start": "12-01",
+      "end": "12-31"
+    },
+    {
+      "outfit_name": "pumpkin_hat",
+      "start": "10-15",
+      "end": "11-02"
+    },
+    {
+      "outfit_name": "rabbit_ears",
+      "start": "03-20",
+      "end": "04-20"
+    }
+  ]
+}
